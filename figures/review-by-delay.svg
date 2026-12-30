@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 344" role="img" aria-labelledby="title desc">
+<title id="title">Poor reviews rise with delivery delays</title><desc id="desc">Share of reviewed orders rated 1 or 2 stars</desc>
+<style>text{font-family:Arial,sans-serif;fill:#18283d}.title{font-size:28px;font-weight:bold}.sub,.tick{fill:#47586b;font-size:16px}.label,.value{font-size:18px}.value{font-weight:bold}</style>
+<rect width="1000" height="344" rx="12" fill="#fff"/>
+<text class="title" x="30" y="43">Poor reviews rise with delivery delays</text>
+<text class="sub" x="30" y="72">Share of reviewed orders rated 1 or 2 stars</text>
+<path d="M255.0 96 V292" stroke="#dce4ed"/>
+<text class="tick" text-anchor="middle" x="255.0" y="315">0%</text>
+<path d="M396.25 96 V292" stroke="#dce4ed"/>
+<text class="tick" text-anchor="middle" x="396.25" y="315">25%</text>
+<path d="M537.5 96 V292" stroke="#dce4ed"/>
+<text class="tick" text-anchor="middle" x="537.5" y="315">50%</text>
+<path d="M678.75 96 V292" stroke="#dce4ed"/>
+<text class="tick" text-anchor="middle" x="678.75" y="315">75%</text>
+<path d="M820.0 96 V292" stroke="#dce4ed"/>
+<text class="tick" text-anchor="middle" x="820.0" y="315">100%</text>
+<text class="label" x="30" y="125">By promised date</text>
+<rect x="255" y="106" width="52.4" height="25" rx="3" fill="#295377"/>
+<text class="value" x="318.4" y="125">9.3%</text>
+<text class="label" x="30" y="170">1–2 days late</text>
+<rect x="255" y="151" width="143.8" height="25" rx="3" fill="#ad4d19"/>
+<text class="value" x="409.8" y="170">25.4%</text>
+<text class="label" x="30" y="215">3–7 days late</text>
+<rect x="255" y="196" width="360.8" height="25" rx="3" fill="#ad4d19"/>
+<text class="value" x="626.8" y="215">63.9%</text>
+<text class="label" x="30" y="260">8+ days late</text>
+<rect x="255" y="241" width="448.0" height="25" rx="3" fill="#ad4d19"/>
+<text class="value" x="714.0" y="260">79.3%</text>
+</svg>

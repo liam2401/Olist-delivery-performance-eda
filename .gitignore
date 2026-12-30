@@ -1,0 +1,20 @@
+/archive/
+/archive.zip
+/data/processed/
+/.venv/
+/venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local previews and dashboard authoring files
+/notebooks/olist_delivery_eda.html
+/dashboard/*
+!/dashboard/olist_board_dashboard.html
+
+# Local Tableau data, workbooks, recovery files, and extracts
+/tableau/data/
+/tableau/*.twb
+/tableau/*.twbx
+/tableau/*.twbr
+/tableau/*.hyper

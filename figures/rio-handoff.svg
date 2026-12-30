@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 344" role="img" aria-labelledby="title desc">
+<title id="title">The largest gap came after carrier handoff</title><desc id="desc">Sao Paulo to Rio de Janeiro · Median days at each stage</desc>
+<style>text{font-family:Arial,sans-serif;fill:#18283d}.title{font-size:28px;font-weight:bold}.sub,.tick{fill:#47586b;font-size:16px}.label,.value{font-size:18px}.value{font-weight:bold}</style>
+<rect width="1000" height="344" rx="12" fill="#fff"/>
+<text class="title" x="30" y="43">The largest gap came after carrier handoff</text>
+<text class="sub" x="30" y="72">Sao Paulo to Rio de Janeiro · Median days at each stage</text>
+<path d="M255.0 96 V292" stroke="#dce4ed"/>
+<text class="tick" text-anchor="middle" x="255.0" y="315">0</text>
+<path d="M416.42857142857144 96 V292" stroke="#dce4ed"/>
+<text class="tick" text-anchor="middle" x="416.42857142857144" y="315">10</text>
+<path d="M577.8571428571429 96 V292" stroke="#dce4ed"/>
+<text class="tick" text-anchor="middle" x="577.8571428571429" y="315">20</text>
+<path d="M739.2857142857142 96 V292" stroke="#dce4ed"/>
+<text class="tick" text-anchor="middle" x="739.2857142857142" y="315">30</text>
+<text class="label" x="30" y="125">Before handoff · On time</text>
+<rect x="255" y="106" width="35.5" height="25" rx="3" fill="#31847d"/>
+<text class="value" x="301.5" y="125">2.2 days</text>
+<text class="label" x="30" y="170">Before handoff · Late</text>
+<rect x="255" y="151" width="51.0" height="25" rx="3" fill="#ad4d19"/>
+<text class="value" x="317.0" y="170">3.2 days</text>
+<text class="label" x="30" y="215">After handoff · On time</text>
+<rect x="255" y="196" width="130.2" height="25" rx="3" fill="#31847d"/>
+<text class="value" x="396.2" y="215">8.1 days</text>
+<text class="label" x="30" y="260">After handoff · Late</text>
+<rect x="255" y="241" width="485.1" height="25" rx="3" fill="#ad4d19"/>
+<text class="value" x="751.1" y="260">30.1 days</text>
+</svg>
